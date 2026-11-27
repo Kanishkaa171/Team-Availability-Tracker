@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Team Availability Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <span>✦</span> TeamSync
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#team">Team</a>
+        </div>
+
+        <div class="nav-profile">
+            <div class="profile-circle">A</div>
+            <span>Admin</span>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="tag">TEAM MANAGEMENT</span>
+
+            <h1>Know who's <br> <span>available.</span></h1>
+
+            <p>
+                Stay connected with your team.
+                Track availability, manage schedules
+                and keep everyone in sync.
+            </p>
+
+            <a href="#dashboard" class="hero-btn">
+                Explore Dashboard →
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-card">
+                <div class="visual-icon">✦</div>
+                <h3>Team Overview</h3>
+                <p>Your workspace, all in one place.</p>
+
+                <div class="visual-status">
+                    <span></span> Live Team Status
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <main id="dashboard">
+
+        <section class="dashboard-header">
+            <div>
+                <span class="section-label">OVERVIEW</span>
+                <h2>Dashboard</h2>
+                <p>Here's what's happening with your team.</p>
+            </div>
+
+            <div class="live-indicator">
+                <span></span> Live Updates
+            </div>
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <p>Total Members</p>
+                <h3 id="total-members">--</h3>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🟢</div>
+                <p>Available</p>
+                <h3 id="available-count">--</h3>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🟠</div>
+                <p>Busy</p>
+                <h3 id="busy-count">--</h3>
+            </div>
+
+        </section>
+
+
+        <!-- TEAM SECTION -->
+        <section class="team-section" id="team">
+
+            <div class="team-heading">
+                <div>
+                    <span class="section-label">YOUR PEOPLE</span>
+                    <h2>Team Members</h2>
+                    <p>Manage your team's current availability.</p>
+                </div>
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="controls">
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search team members..."
+                >
+
+                <select id="filter-status">
+                    <option value="all">All Members</option>
+                    <option value="available">Available</option>
+                    <option value="busy">Busy</option>
+                </select>
+
+            </div>
+
+
+            <!-- TEAM MEMBER CARDS -->
+            <div id="team-list" class="team-grid">
+
+                <p>Loading team members...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">✦ TeamSync</div>
+
+        <p>Making teamwork simpler, one update at a time.</p>
+
+        <span>© 2026 TeamSync. All rights reserved.</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
